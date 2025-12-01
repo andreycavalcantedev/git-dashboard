@@ -49,6 +49,11 @@ export default function FindRepository() {
                     value={userName}
                     onChange={(e) => {setUserName(e.target.value)}}
                     fullWidth
+                    onKeyDown={(e) => {
+                        if (e.key === "Enter") {
+                            searchRepository();
+                        }
+                    }}
                     sx={{ 
                         width: "400px",
                     }}
